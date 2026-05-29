@@ -28,4 +28,4 @@ Once the program is running in the terminal, follow these steps:
 3. **Brightness Amount (If applicable):** If you selected 2, enter a value between 1 and 100.
 4. **Retrieve Output:** The program will process the pixels and generate a new file named `output.bmp` in the same folder.
 
-**Note:** The input image *must* be an uncompressed
+**Note:** The input image *must* be an uncompressed 24-bit BMP file. PNGs or JPEGs will not work due to their compression algorithms.
